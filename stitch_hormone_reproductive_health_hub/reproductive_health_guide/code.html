@@ -1,0 +1,326 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Reproductive Health - Femora</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary": "#ffffff",
+          "on-primary-fixed-variant": "#881645",
+          "primary-fixed": "#ffd9e1",
+          "primary": "#7c093d",
+          "on-tertiary-fixed-variant": "#03504c",
+          "on-primary-fixed": "#3f001b",
+          "primary-fixed-dim": "#ffb1c5",
+          "on-error-container": "#93000a",
+          "on-secondary-fixed-variant": "#8a1342",
+          "on-secondary-fixed": "#3f0019",
+          "on-background": "#1b1c1c",
+          "surface-container-lowest": "#ffffff",
+          "tertiary-fixed-dim": "#94d2cc",
+          "surface-tint": "#a8315d",
+          "surface-container-low": "#f5f3f3",
+          "surface-bright": "#fbf9f9",
+          "surface-container-highest": "#e4e2e2",
+          "on-secondary-container": "#720033",
+          "on-tertiary-fixed": "#00201e",
+          "error": "#ba1a1a",
+          "inverse-surface": "#303031",
+          "tertiary-fixed": "#afeee8",
+          "surface-container-high": "#e9e8e8",
+          "secondary-fixed-dim": "#ffb1c3",
+          "error-container": "#ffdad6",
+          "surface": "#fbf9f9",
+          "surface-variant": "#e4e2e2",
+          "tertiary-container": "#1d5f5a",
+          "surface-container": "#efeded",
+          "on-primary-container": "#ffb7c9",
+          "primary-container": "#9c2754",
+          "on-tertiary": "#ffffff",
+          "inverse-primary": "#ffb1c5",
+          "on-tertiary-container": "#98d6d0",
+          "secondary-container": "#ff719b",
+          "secondary-fixed": "#ffd9e0",
+          "on-surface": "#1b1c1c",
+          "on-error": "#ffffff",
+          "on-primary": "#ffffff",
+          "secondary": "#aa2f59",
+          "surface-dim": "#dbdada",
+          "outline": "#897176",
+          "inverse-on-surface": "#f2f0f0",
+          "on-surface-variant": "#564146",
+          "outline-variant": "#dcbfc5",
+          "tertiary": "#004743",
+          "background": "#fbf9f9"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "2rem",
+          "gutter-mobile": "0.75rem",
+          "gutter": "1.25rem",
+          "margin-mobile": "1rem",
+          "space-xl": "2.5rem",
+          "space-md": "1rem",
+          "space-lg": "1.5rem",
+          "space-xs": "0.25rem"
+        },
+        "fontFamily": {
+          "label-md": ["Inter"],
+          "body-lg": ["Inter"],
+          "headline-sm": ["Inter"],
+          "body-md": ["Inter"],
+          "headline-xl-mobile": ["Inter"],
+          "headline-lg-mobile": ["Inter"],
+          "headline-lg": ["Inter"],
+          "label-sm": ["Inter"],
+          "headline-xl": ["Inter"],
+          "headline-md": ["Inter"],
+          "body-sm": ["Inter"],
+          "title-md": ["Inter"]
+        },
+        "fontSize": {
+          "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+          "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }],
+          "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }],
+          "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }],
+          "headline-xl-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+          "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+          "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+          "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+          "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+          "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+          "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+          "title-md": ["16px", { "lineHeight": "22px", "fontWeight": "600" }]
+        }
+      }
+    }
+  }
+</script>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        /* Soft, diffused ambient shadow */
+        .shadow-soft {
+            box-shadow: 0 8px 30px rgba(124, 9, 61, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-surface font-body-md min-h-screen pb-24 antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm shadow-on-surface-variant/10">
+<div class="flex items-center justify-between px-margin-mobile py-3 w-full max-w-7xl mx-auto">
+<button class="text-on-surface-variant dark:text-outline hover:opacity-90 transition-opacity active:scale-95 duration-150 flex items-center justify-center p-2 -ml-2 rounded-full">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<div class="flex items-center"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuABTKPEVXn_npKhI4ZZh5zk7fXz9B5TuSJZ9ZQTl-VeKYQyhGNkWHDebfcHFf6m988IOlMaK6SntK0kf1ivZbXhfs2Xw3jIcT2-HCqkYvlfg38M5T_RSdP_kvOnsiF5tqffmE3Y2-JzhkwhrVuJE0dq9oIZMseUS7yiO_jYgnU2T5fx0b7MqjhBtCC9UyB2srWYPxj2O8xJaWpKajhG_4EXY9fN3JWtENFf9caONIsc09nVcEl_k0RrdQ" alt="Femora Logo" class="h-8 w-auto object-contain"></div>
+<button class="text-primary font-title-md text-sm font-semibold hover:opacity-90 transition-opacity active:scale-95 duration-150">
+                Find a Specialist
+            </button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow pt-20 px-margin-mobile flex flex-col gap-6">
+<!-- Hero Section -->
+<section class="flex flex-col gap-2">
+<nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs px-1 py-1.5 mb-3">
+  <a href="#" class="text-on-surface-variant hover:text-primary active:scale-95 text-xs font-medium flex items-center gap-1 transition-colors">
+    <span class="material-symbols-outlined text-[16px]">home</span>
+    <span>Home</span>
+  </a>
+  <span class="material-symbols-outlined text-outline text-[14px]">chevron_right</span>
+  <a href="#" class="text-on-surface-variant hover:text-primary active:scale-95 text-xs font-medium flex items-center gap-1 transition-colors">
+    <span>Guides</span>
+  </a>
+  <span class="material-symbols-outlined text-outline text-[14px]">chevron_right</span>
+  <span class="text-primary font-semibold text-xs" aria-current="page">Reproductive Health</span>
+</nav><h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface">Reproductive Health</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Compassionate, specialized care for your reproductive journey. Explore common conditions, symptoms, and treatment options in a supportive environment.
+            </p>
+<div class="mt-4 rounded-2xl overflow-hidden shadow-soft aspect-[4/3] relative">
+<img class="w-full h-full object-cover" data-alt="A professional, high-key photograph of a diverse female doctor with a reassuring smile, sitting in a bright, modern, minimalist clinical office setting. Soft natural sunlight illuminates the room, emphasizing a clean, accessible, and calming medical aesthetic. The doctor is wearing a white coat over a light blue blouse, looking directly and empathetically at the viewer." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWkOZ4p5R-rNZ1h2puh4gi18DiVIsdRwRigr7cu-Zyb-J7CrUb1iEETKb8lKcrN3jCFhcgjtCWWvycQwI7xqN6xug4zTTq0KFEhLDAjmh9wUGgCQf-eBmxa93neq9wTlPl971bhmW7grPuwzpK59KdoJtinj4h7k447NRkT0_nZEPWt5Y7XkbU9QGy-x2wgCo9xFbgiMK1gg3sQ4Au0JOg7reX7PZa_1zATQnFRA6fSocW5oVJtwTWcQ">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+</section>
+<!-- Female & Comprehensive Care Section -->
+<section class="flex flex-col gap-4">
+<!-- Section Header -->
+<div class="bg-primary-fixed text-on-primary-fixed rounded-2xl p-5 flex flex-col gap-1 shadow-soft">
+<h2 class="font-headline-md text-headline-md flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">spa</span>
+                    Female &amp; Comprehensive Care
+                </h2>
+<p class="font-body-sm text-body-sm opacity-90">Addressing complex conditions and general reproductive wellbeing.</p>
+</div>
+<!-- Bento List -->
+<div class="flex flex-col gap-3">
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined">female</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Endometriosis</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Pelvic pain and tissue growth</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined">fiber_manual_record</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Uterine Fibroids</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Noncancerous growths</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined">toll</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Ovarian Cysts</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Fluid-filled sacs on ovaries</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined">sick</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Pelvic Pain</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Chronic or acute discomfort</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined">date_range</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Irregular Periods</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Menstrual cycle variations</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined">pregnant_woman</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Pregnancy-Related</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Complications and concerns</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-primary flex-shrink-0">
+<span class="material-symbols-outlined">diversity_1</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Infertility</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Challenges with conception</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</div>
+</section>
+<!-- Male Specific Care Section -->
+<section class="flex flex-col gap-4 mb-8">
+<!-- Section Header -->
+<div class="bg-secondary-fixed text-on-secondary-fixed rounded-2xl p-5 flex flex-col gap-1 shadow-soft">
+<h2 class="font-headline-md text-headline-md flex items-center gap-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">male</span>
+                    Male Specific Care
+                </h2>
+<p class="font-body-sm text-body-sm opacity-90">Focused diagnostics and treatments for male reproductive health.</p>
+</div>
+<!-- Bento List -->
+<div class="flex flex-col gap-3">
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined">health_metrics</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Erectile Dysfunction</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Performance and function</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined">diversity_2</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Male Infertility</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Factors affecting fertility</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+<a class="bg-surface-container-lowest rounded-xl p-4 shadow-soft flex items-center gap-4 hover:bg-surface-container-low transition-colors active:scale-[0.98]" href="#">
+<div class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-secondary flex-shrink-0">
+<span class="material-symbols-outlined">medication_liquid</span>
+</div>
+<div class="flex-grow">
+<h3 class="font-title-md text-sm font-semibold text-on-surface">Low Sperm Count</h3>
+<p class="font-body-sm text-sm text-on-surface-variant line-clamp-1">Analysis and improvement</p>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_right</span>
+</a>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<div class="fixed bottom-20 left-4 z-40">
+  <a href="#" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest/95 backdrop-blur-md text-primary font-semibold text-xs border border-outline-variant/30 shadow-md hover:shadow-lg transition-all active:scale-95 duration-150">
+    <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+    <span>Back to Previous Guide</span>
+  </a>
+</div><nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-2xl bg-surface shadow-[0_-4px_24px_rgba(124,9,61,0.06)] flex justify-around items-center h-16 px-4 pb-safe md:hidden border-t border-outline-variant/30">
+<!-- Home (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 duration-200 w-16 h-full">
+<span class="material-symbols-outlined text-[24px]">home</span>
+<span class="font-label-sm text-label-sm mt-0.5">Home</span>
+</button>
+<!-- Symptoms (Active based on page intent) -->
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary rounded-full px-5 py-1.5 shadow-sm active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">analytics</span>
+<span class="font-label-sm text-label-sm mt-0.5 font-semibold">Symptoms</span>
+</button>
+<!-- Topics (Inactive) -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 duration-200 w-16 h-full">
+<span class="material-symbols-outlined text-[24px]">import_contacts</span>
+<span class="font-label-sm text-label-sm mt-0.5">Topics</span>
+</button>
+</nav>
+
+
+</body></html>

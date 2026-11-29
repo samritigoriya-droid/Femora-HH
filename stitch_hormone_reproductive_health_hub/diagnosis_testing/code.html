@@ -1,0 +1,390 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Diagnosis &amp; Testing - Serene Health</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary": "#ffffff",
+          "on-primary-fixed-variant": "#881645",
+          "primary-fixed": "#ffd9e1",
+          "primary": "#7c093d",
+          "on-tertiary-fixed-variant": "#03504c",
+          "on-primary-fixed": "#3f001b",
+          "primary-fixed-dim": "#ffb1c5",
+          "on-error-container": "#93000a",
+          "on-secondary-fixed-variant": "#8a1342",
+          "on-secondary-fixed": "#3f0019",
+          "on-background": "#1b1c1c",
+          "surface-container-lowest": "#ffffff",
+          "tertiary-fixed-dim": "#94d2cc",
+          "surface-tint": "#a8315d",
+          "surface-container-low": "#f5f3f3",
+          "surface-bright": "#fbf9f9",
+          "surface-container-highest": "#e4e2e2",
+          "on-secondary-container": "#720033",
+          "on-tertiary-fixed": "#00201e",
+          "error": "#ba1a1a",
+          "inverse-surface": "#303031",
+          "tertiary-fixed": "#afeee8",
+          "surface-container-high": "#e9e8e8",
+          "secondary-fixed-dim": "#ffb1c3",
+          "error-container": "#ffdad6",
+          "surface": "#fbf9f9",
+          "surface-variant": "#e4e2e2",
+          "tertiary-container": "#1d5f5a",
+          "surface-container": "#efeded",
+          "on-primary-container": "#ffb7c9",
+          "primary-container": "#9c2754",
+          "on-tertiary": "#ffffff",
+          "inverse-primary": "#ffb1c5",
+          "on-tertiary-container": "#98d6d0",
+          "secondary-container": "#ff719b",
+          "secondary-fixed": "#ffd9e0",
+          "on-surface": "#1b1c1c",
+          "on-error": "#ffffff",
+          "on-primary": "#ffffff",
+          "secondary": "#aa2f59",
+          "surface-dim": "#dbdada",
+          "outline": "#897176",
+          "inverse-on-surface": "#f2f0f0",
+          "on-surface-variant": "#564146",
+          "outline-variant": "#dcbfc5",
+          "tertiary": "#004743",
+          "background": "#fbf9f9"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "2rem",
+          "gutter-mobile": "0.75rem",
+          "gutter": "1.25rem",
+          "margin-mobile": "1rem",
+          "space-xl": "2.5rem",
+          "space-md": "1rem",
+          "space-lg": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-xs": "0.25rem"
+        },
+        "fontFamily": {
+          "label-md": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "headline-sm": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-xl-mobile": [
+            "Inter"
+          ],
+          "headline-lg-mobile": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "headline-xl": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Inter"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "title-md": [
+            "Inter"
+          ]
+        },
+        "fontSize": {
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "body-lg": [
+            "17px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "18px",
+            {
+              "lineHeight": "24px",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "15px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-xl-mobile": [
+            "30px",
+            {
+              "lineHeight": "38px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg-mobile": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-xl": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "22px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "title-md": [
+            "16px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script>
+<style>
+        .ambient-shadow {
+            box-shadow: 0 8px 32px rgba(124, 9, 61, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased md:bg-surface-container-low selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 backdrop-blur-md shadow-sm shadow-on-surface-variant/10">
+<div class="flex items-center justify-between px-margin-mobile py-space-sm w-full max-w-7xl mx-auto">
+<button aria-label="Menu" class="flex items-center justify-center p-2 text-on-surface-variant hover:opacity-90 transition-opacity active:scale-95 duration-150 rounded-full">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex items-center"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjaMGPSNeMiEfBfqeqq-l9Pxll6BvvfXYrmNAGdFYx8DtjISoG0thEwziJymCJNeZ9TIppbas_BGZV1b9wmmHalmsB6IM8vXU22wZFLahQWjAUzzQBxuiPtw4C5fRTRnaId_4e5_Qw96Qbq3P1g3KPvwWTjnWVc4ns6h5WQ-UlE9vh2yrtOBL8qOiNYHOVwHO8nGl9W2PtzuK2Nz3pL47nZjEl_wN-ytZFxY8ZATWSddExKKcSDDoV-g" alt="Femora" class="h-9 w-auto object-contain"></div>
+<button class="font-label-md text-label-md bg-primary text-on-primary px-4 py-2 rounded-full hover:bg-surface-tint transition-colors active:scale-95 duration-150 shadow-sm">
+                Find a Specialist
+            </button>
+</div>
+</header>
+<!-- Main Content Canvas (Mobile Focused Layout) -->
+<main class="pt-24 pb-32 px-margin-mobile w-full max-w-md mx-auto md:bg-surface md:shadow-xl md:shadow-on-surface-variant/5 md:min-h-screen md:rounded-t-3xl">
+<!-- Hero Section -->
+<section class="mb-space-lg text-center flex flex-col items-center">
+<div class="w-16 h-16 bg-primary text-on-primary rounded-full flex items-center justify-center mb-space-sm shadow-sm">
+<span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: 'FILL' 1;">biotech</span>
+</div>
+<nav aria-label="Breadcrumb" class="flex items-center gap-1.5 text-xs px-1 py-1.5 mb-3">
+<a href="#" class="text-on-surface-variant hover:text-primary active:scale-95 text-xs font-medium flex items-center gap-1 transition-colors duration-150">
+<span class="material-symbols-outlined" style="font-size: 14px;">home</span>
+<span>Home</span>
+</a>
+<span class="material-symbols-outlined text-on-surface-variant/60" style="font-size: 14px;">chevron_right</span>
+<a href="#" class="text-on-surface-variant hover:text-primary active:scale-95 text-xs font-medium flex items-center gap-1 transition-colors duration-150">
+<span>Guides</span>
+</a>
+<span class="material-symbols-outlined text-on-surface-variant/60" style="font-size: 14px;">chevron_right</span>
+<span class="text-primary font-semibold text-xs" aria-current="page">Diagnosis &amp; Testing</span>
+</nav><h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-space-xs font-semibold">Diagnosis &amp; Testing</h1>
+<p class="font-body-md text-body-md text-on-surface-variant px-4">
+                Understanding common medical evaluation methods. We use simple language so you know exactly what to expect.
+            </p>
+</section>
+<!-- Evaluation Methods List -->
+<section class="space-y-space-sm mb-space-xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-space-md px-2 font-semibold">Common Methods</h2>
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md ambient-shadow flex items-start gap-4 border border-outline-variant/30">
+<div class="p-2.5 bg-primary-fixed rounded-lg text-primary mt-0.5 flex items-center justify-center">
+<span class="material-symbols-outlined">history_edu</span>
+</div>
+<div>
+<h3 class="font-label-md text-title-md font-semibold text-on-surface mb-1">Medical History</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">A discussion about your past health, family genetics, and current lifestyle habits.</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md ambient-shadow flex items-start gap-4 border border-outline-variant/30">
+<div class="p-2.5 bg-primary-fixed rounded-lg text-primary mt-0.5 flex items-center justify-center">
+<span class="material-symbols-outlined">stethoscope</span>
+</div>
+<div>
+<h3 class="font-label-md text-title-md font-semibold text-on-surface mb-1">Physical Exam</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">A standard check of your body's overall health, including vitals and listening to your heart.</p>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md ambient-shadow flex items-start gap-4 border border-outline-variant/30">
+<div class="p-2.5 bg-primary-fixed rounded-lg text-primary mt-0.5 flex items-center justify-center">
+<span class="material-symbols-outlined">bloodtype</span>
+</div>
+<div>
+<h3 class="font-label-md text-title-md font-semibold text-on-surface mb-1">Blood Tests</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Used to check nutrient levels, organ function, and screen for various conditions.</p>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md ambient-shadow flex items-start gap-4 border border-outline-variant/30">
+<div class="p-2.5 bg-primary-fixed rounded-lg text-primary mt-0.5 flex items-center justify-center">
+<span class="material-symbols-outlined">science</span>
+</div>
+<div>
+<h3 class="font-label-md text-title-md font-semibold text-on-surface mb-1">Hormone &amp; Thyroid Testing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Specific blood work to measure chemical messengers that control metabolism and reproduction.</p>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md ambient-shadow flex items-start gap-4 border border-outline-variant/30">
+<div class="p-2.5 bg-primary-fixed rounded-lg text-primary mt-0.5 flex items-center justify-center">
+<span class="material-symbols-outlined">waves</span>
+</div>
+<div>
+<h3 class="font-label-md text-title-md font-semibold text-on-surface mb-1">Ultrasound</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Painless sound waves create images of internal organs, often used for pelvic or abdominal issues.</p>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md ambient-shadow flex items-start gap-4 border border-outline-variant/30">
+<div class="p-2.5 bg-primary-fixed rounded-lg text-primary mt-0.5 flex items-center justify-center">
+<span class="material-symbols-outlined">pregnant_woman</span>
+</div>
+<div>
+<h3 class="font-label-md text-title-md font-semibold text-on-surface mb-1">Pelvic Exam</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">A physical assessment of female reproductive organs to check for cysts, fibroids, or infections.</p>
+</div>
+</div>
+<!-- Card 7 -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md ambient-shadow flex items-start gap-4 border border-outline-variant/30">
+<div class="p-2.5 bg-primary-fixed rounded-lg text-primary mt-0.5 flex items-center justify-center">
+<span class="material-symbols-outlined">drive_file_rename</span>
+</div>
+<div>
+<h3 class="font-label-md text-title-md font-semibold text-on-surface mb-1">Semen Analysis</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">A laboratory test to evaluate sperm health, count, and motility for fertility assessments.</p>
+</div>
+</div>
+</section>
+<!-- Image Break -->
+<div class="w-full h-48 rounded-2xl mb-space-xl overflow-hidden ambient-shadow relative">
+<img class="object-cover w-full h-full absolute inset-0" data-alt="A comforting, bright, and airy modern medical consultation room bathed in soft natural daylight. A diverse female doctor in a crisp white coat sits across from a relaxed patient, discussing medical charts on a digital tablet. The setting feels calm, premium, and trustworthy, avoiding harsh clinical lighting. Soft whites, light grays, and subtle blue accents dominate the color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWZwyujdeGNEZLHdU6TqYvIlZJnlQuc-CMtVDiismgCpJVIDiNsD6Gsc1uPvhjXxbLWUmpNjCmYbEWW-YfqKxZFvJvy7D6gjBRqcBZo19H5l21C9oufY3PRCznBStMfxoTgaW1LSizhmVnxLr4BB6i_DDmas7fu3em1UtsPZZaXBxe9Kj5ZIPzxAHthJkzqXC8Tf2PcYnGeAOEkVcSYB5Ii9i0x3BV4L-f2qQuSEnL-fVWHS3AVLuang">
+</div>
+<!-- Warning Section (When to See a Doctor) -->
+<section class="bg-error-container/25 border border-error-container rounded-2xl p-space-md">
+<div class="flex items-center gap-3 mb-space-sm">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">warning</span>
+<h2 class="font-headline-md text-headline-md font-semibold text-on-surface">When to See a Doctor</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md text-sm">
+                While some symptoms are harmless, certain red flags require prompt medical evaluation. Please schedule a consultation if you experience:
+            </p>
+<ul class="space-y-3">
+<li class="flex items-start gap-3">
+<div class="w-2 h-2 rounded-full bg-error mt-2 flex-shrink-0"></div>
+<p class="font-body-md text-body-md text-on-surface text-sm"><strong>Persistent pelvic pain</strong> that does not go away with over-the-counter medication.</p>
+</li>
+<li class="flex items-start gap-3">
+<div class="w-2 h-2 rounded-full bg-error mt-2 flex-shrink-0"></div>
+<p class="font-body-md text-body-md text-on-surface text-sm"><strong>Abnormally heavy bleeding</strong> or bleeding between regular cycles.</p>
+</li>
+<li class="flex items-start gap-3">
+<div class="w-2 h-2 rounded-full bg-error mt-2 flex-shrink-0"></div>
+<p class="font-body-md text-body-md text-on-surface text-sm"><strong>Difficulty conceiving</strong> after 12 months of trying (or 6 months if over 35).</p>
+</li>
+</ul>
+</section>
+</main>
+<!-- BottomNavBar -->
+<div class="fixed bottom-20 left-4 z-40 md:hidden">
+  <a href="#" class="flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-surface-container-lowest/95 backdrop-blur-md text-primary border border-outline-variant/30 text-xs font-semibold shadow-md hover:shadow-lg active:scale-95 transition-all duration-150">
+    <span class="material-symbols-outlined" style="font-size: 16px;">arrow_back</span>
+    <span>Back to Previous Guide</span>
+  </a>
+</div><nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-xl bg-surface border-t border-outline-variant/30 shadow-[0_-4px_20px_rgba(124,9,61,0.06)] flex justify-around items-center h-16 px-4 pb-safe md:hidden">
+<!-- Home -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 duration-200 w-16">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-sm text-label-sm mt-1">Home</span>
+</button>
+<!-- Symptoms -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 duration-200 w-16">
+<span class="material-symbols-outlined">analytics</span>
+<span class="font-label-sm text-label-sm mt-1">Symptoms</span>
+</button>
+<!-- Topics (Active) -->
+<button class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-5 py-1.5 shadow-sm active:scale-90 duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">import_contacts</span>
+<span class="font-label-sm text-label-sm mt-0.5">Topics</span>
+</button>
+</nav>
+
+
+</body></html>

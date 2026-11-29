@@ -1,0 +1,398 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Hormonal Problems - Femora</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary": "#ffffff",
+          "on-primary-fixed-variant": "#881645",
+          "primary-fixed": "#ffd9e1",
+          "primary": "#7c093d",
+          "on-tertiary-fixed-variant": "#03504c",
+          "on-primary-fixed": "#3f001b",
+          "primary-fixed-dim": "#ffb1c5",
+          "on-error-container": "#93000a",
+          "on-secondary-fixed-variant": "#8a1342",
+          "on-secondary-fixed": "#3f0019",
+          "on-background": "#1b1c1c",
+          "surface-container-lowest": "#ffffff",
+          "tertiary-fixed-dim": "#94d2cc",
+          "surface-tint": "#a8315d",
+          "surface-container-low": "#f5f3f3",
+          "surface-bright": "#fbf9f9",
+          "surface-container-highest": "#e4e2e2",
+          "on-secondary-container": "#720033",
+          "on-tertiary-fixed": "#00201e",
+          "error": "#ba1a1a",
+          "inverse-surface": "#303031",
+          "tertiary-fixed": "#afeee8",
+          "surface-container-high": "#e9e8e8",
+          "secondary-fixed-dim": "#ffb1c3",
+          "error-container": "#ffdad6",
+          "surface": "#fbf9f9",
+          "surface-variant": "#e4e2e2",
+          "tertiary-container": "#1d5f5a",
+          "surface-container": "#efeded",
+          "on-primary-container": "#ffb7c9",
+          "primary-container": "#9c2754",
+          "on-tertiary": "#ffffff",
+          "inverse-primary": "#ffb1c5",
+          "on-tertiary-container": "#98d6d0",
+          "secondary-container": "#ff719b",
+          "secondary-fixed": "#ffd9e0",
+          "on-surface": "#1b1c1c",
+          "on-error": "#ffffff",
+          "on-primary": "#ffffff",
+          "secondary": "#aa2f59",
+          "surface-dim": "#dbdada",
+          "outline": "#897176",
+          "inverse-on-surface": "#f2f0f0",
+          "on-surface-variant": "#564146",
+          "outline-variant": "#dcbfc5",
+          "tertiary": "#004743",
+          "background": "#fbf9f9"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "2rem",
+          "gutter-mobile": "0.75rem",
+          "gutter": "1.25rem",
+          "margin-mobile": "1rem",
+          "space-xl": "2.5rem",
+          "space-md": "1rem",
+          "space-lg": "1.5rem",
+          "space-xs": "0.25rem"
+        },
+        "fontFamily": {
+          "label-md": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "headline-sm": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-xl-mobile": [
+            "Inter"
+          ],
+          "headline-lg-mobile": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "headline-xl": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Inter"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "title-md": [
+            "Inter"
+          ]
+        },
+        "fontSize": {
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "body-lg": [
+            "17px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "18px",
+            {
+              "lineHeight": "24px",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "15px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-xl-mobile": [
+            "30px",
+            {
+              "lineHeight": "38px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg-mobile": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "11px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.04em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-xl": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "22px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "title-md": [
+            "16px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script>
+<style>
+        .ambient-shadow { box-shadow: 0 10px 30px rgba(124, 9, 61, 0.06); }
+        .ambient-shadow-deep { box-shadow: 0 20px 40px rgba(124, 9, 61, 0.1); }
+        .glass-header { backdrop-filter: blur(10px); background-color: rgba(251, 249, 249, 0.85); }
+        
+        .bento-card {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .bento-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 40px rgba(124, 9, 61, 0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 glass-header shadow-sm shadow-on-surface-variant/10 hidden md:flex items-center justify-between px-space-xl py-space-sm max-w-7xl mx-auto border-b border-outline-variant/20">
+<div class="flex items-center gap-space-sm">
+<button class="text-on-surface-variant hover:opacity-90 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7nRyr93qiyChNfGR5lh1YlION9kKZf2fSUe9RaWIY1XGq9V-_9l_KlnoB3yAHpiwJKPoN-HqYW0_W1m2GC1CAhN7a_YyC0vuldnLBmRasSUhFupwWNsWBSoSnpRCxzysaAboVBwtPlIFjm5BKtxTpIlC37L4U0di6jvaLZVfeifJGoU6-s2savS01wRtH8_j9w2uY7i3C7sNdlAWWga4c1UMFzcdXsdgRiI699aXrsr2S3O4vBnvoow" alt="Femora Logo" class="h-8 w-auto object-contain"><span class="font-headline-md text-headline-md font-semibold text-primary">Femora</span>
+</div>
+<button class="font-label-md text-label-md text-primary font-semibold hover:opacity-90 transition-opacity active:scale-95 duration-150">Find a Specialist</button>
+</header>
+<!-- Mobile Header -->
+<header class="fixed top-0 left-0 w-full z-50 glass-header shadow-sm shadow-on-surface-variant/10 md:hidden flex items-center justify-between px-margin-mobile py-space-sm border-b border-outline-variant/20">
+<div class="flex items-center gap-space-sm">
+<button class="text-on-surface-variant active:scale-95 duration-150">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7nRyr93qiyChNfGR5lh1YlION9kKZf2fSUe9RaWIY1XGq9V-_9l_KlnoB3yAHpiwJKPoN-HqYW0_W1m2GC1CAhN7a_YyC0vuldnLBmRasSUhFupwWNsWBSoSnpRCxzysaAboVBwtPlIFjm5BKtxTpIlC37L4U0di6jvaLZVfeifJGoU6-s2savS01wRtH8_j9w2uY7i3C7sNdlAWWga4c1UMFzcdXsdgRiI699aXrsr2S3O4vBnvoow" alt="Femora Logo" class="h-8 w-auto object-contain"><span class="font-headline-md text-headline-md font-semibold text-primary">Femora</span>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[80px] pb-[100px] md:pt-[100px] md:pb-space-xl px-margin-mobile md:px-margin max-w-7xl mx-auto w-full">
+<!-- Hero Section -->
+<section class="mb-space-xl text-center md:text-left mt-space-lg">
+<nav aria-label="Breadcrumb" class="flex items-center gap-1.5 px-1 py-1.5 mb-3 text-xs text-on-surface-variant overflow-x-auto justify-center md:justify-start"><a href="#" class="flex items-center gap-1 text-on-surface-variant hover:text-primary active:scale-95 transition-all text-xs font-medium"><span class="material-symbols-outlined text-[16px]">home</span><span>Home</span></a><span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_right</span><a href="#" class="text-on-surface-variant hover:text-primary active:scale-95 transition-all text-xs font-medium">Guides</a><span class="material-symbols-outlined text-[14px] text-outline-variant">chevron_right</span><span class="text-primary font-semibold text-xs" aria-current="page">Hormonal Health</span></nav><h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-primary mb-space-xs font-semibold">Understanding Hormonal Health</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl">
+                Hormones are your body's chemical messengers. When they are out of balance, it can affect everything from your mood to your metabolism. Explore common hormonal conditions below to understand symptoms, causes, and when to seek professional medical advice.
+            </p>
+</section>
+<!-- Bento Grid Layout for Educational Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1: Thyroid Disorders -->
+<article class="bg-surface-container-lowest rounded-xl ambient-shadow p-space-md bento-card flex flex-col relative overflow-hidden border border-outline-variant/30">
+<div class="absolute top-0 right-0 w-24 h-24 bg-tertiary-fixed/30 rounded-bl-full -mr-4 -mt-4 pointer-events-none"></div>
+<header class="flex items-center gap-space-sm mb-space-md relative z-10">
+<div class="w-10 h-10 rounded-full bg-tertiary-fixed text-on-tertiary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Thyroid Disorders</h2>
+</header>
+<div class="space-y-space-sm flex-grow relative z-10 text-on-surface-variant">
+<p class="font-body-md text-body-md"><strong class="text-on-surface">Definition:</strong> Conditions affecting the thyroid gland, leading to overproduction (hyperthyroidism) or underproduction (hypothyroidism) of hormones.</p>
+<div class="bg-surface-container-low p-space-sm rounded-lg border border-outline-variant/20">
+<h3 class="font-label-md text-label-md text-on-surface mb-space-xs">Common Symptoms</h3>
+<ul class="list-disc pl-5 font-body-md text-body-md space-y-1">
+<li>Fatigue or unexplained weight changes</li>
+<li>Temperature sensitivity</li>
+<li>Changes in heart rate</li>
+</ul>
+</div>
+<div class="mt-space-sm">
+<p class="font-body-md text-body-md mb-space-xs"><strong class="text-on-surface">Causes:</strong> Autoimmune diseases (Hashimoto's, Graves'), iodine deficiency, or nodules.</p>
+<p class="font-body-md text-body-md mb-space-xs"><strong class="text-on-surface">Evaluation:</strong> Blood tests (TSH, Free T3, Free T4), ultrasounds.</p>
+<p class="font-body-md text-body-md"><strong class="text-on-surface">Treatment:</strong> Hormone replacement therapy, antithyroid medications, radioactive iodine.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/30 relative z-10">
+<p class="font-label-md text-label-md text-tertiary font-semibold flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px]">medical_services</span>
+                        Seek Advice: Persistent fatigue, sudden weight changes, or a visible neck lump.
+                    </p>
+</div>
+</article>
+<!-- Card 2: PCOS/PCOD -->
+<article class="bg-surface-container-lowest rounded-xl ambient-shadow p-space-md bento-card flex flex-col relative overflow-hidden border border-outline-variant/30">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-fixed/40 rounded-bl-full -mr-4 -mt-4 pointer-events-none"></div>
+<header class="flex items-center gap-space-sm mb-space-md relative z-10">
+<div class="w-10 h-10 rounded-full bg-primary-container text-surface-container-lowest flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">female</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">PCOS / PCOD</h2>
+</header>
+<div class="space-y-space-sm flex-grow relative z-10 text-on-surface-variant">
+<p class="font-body-md text-body-md"><strong class="text-on-surface">Definition:</strong> Polycystic Ovary Syndrome is a hormonal disorder common among women of reproductive age causing enlarged ovaries with small cysts.</p>
+<div class="bg-surface-container-low p-space-sm rounded-lg border border-outline-variant/20">
+<h3 class="font-label-md text-label-md text-on-surface mb-space-xs">Common Symptoms</h3>
+<ul class="list-disc pl-5 font-body-md text-body-md space-y-1">
+<li>Irregular periods</li>
+<li>Excess facial/body hair</li>
+<li>Acne or male-pattern baldness</li>
+</ul>
+</div>
+<div class="mt-space-sm">
+<p class="font-body-md text-body-md mb-space-xs"><strong class="text-on-surface">Causes:</strong> Exact cause unknown; linked to excess insulin, low-grade inflammation, and genetics.</p>
+<p class="font-body-md text-body-md mb-space-xs"><strong class="text-on-surface">Evaluation:</strong> Pelvic exam, blood tests (androgen levels), ultrasound.</p>
+<p class="font-body-md text-body-md"><strong class="text-on-surface">Treatment:</strong> Lifestyle changes, birth control pills, progestin therapy, medications for insulin resistance.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/30 relative z-10">
+<p class="font-label-md text-label-md text-primary font-semibold flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px]">medical_services</span>
+                        Seek Advice: Irregular periods, difficulty getting pregnant, or sudden excess hair growth.
+                    </p>
+</div>
+</article>
+<!-- Card 3: Insulin Resistance -->
+<article class="bg-surface-container-lowest rounded-xl ambient-shadow p-space-md bento-card flex flex-col relative overflow-hidden border border-outline-variant/30">
+<div class="absolute top-0 right-0 w-24 h-24 bg-secondary-fixed/50 rounded-bl-full -mr-4 -mt-4 pointer-events-none"></div>
+<header class="flex items-center gap-space-sm mb-space-md relative z-10">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">monitor_weight</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Insulin Resistance</h2>
+</header>
+<div class="space-y-space-sm flex-grow relative z-10 text-on-surface-variant">
+<p class="font-body-md text-body-md"><strong class="text-on-surface">Definition:</strong> When cells in muscles, fat, and the liver don't respond well to insulin and can't easily take up glucose from blood.</p>
+<div class="bg-surface-container-low p-space-sm rounded-lg border border-outline-variant/20">
+<h3 class="font-label-md text-label-md text-on-surface mb-space-xs">Common Symptoms</h3>
+<ul class="list-disc pl-5 font-body-md text-body-md space-y-1">
+<li>Increased hunger or thirst</li>
+<li>Dark patches of skin (acanthosis nigricans)</li>
+<li>Weight gain around the middle</li>
+</ul>
+</div>
+<div class="mt-space-sm">
+<p class="font-body-md text-body-md mb-space-xs"><strong class="text-on-surface">Causes:</strong> Excess body weight, physical inactivity, sleep issues, smoking.</p>
+<p class="font-body-md text-body-md mb-space-xs"><strong class="text-on-surface">Evaluation:</strong> A1C test, Fasting Plasma Glucose, Oral Glucose Tolerance Test.</p>
+<p class="font-body-md text-body-md"><strong class="text-on-surface">Treatment:</strong> Diet modification, increased physical activity, weight loss, sometimes metformin.</p>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/30 relative z-10">
+<p class="font-label-md text-label-md text-secondary font-semibold flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px]">medical_services</span>
+                        Seek Advice: Extreme thirst, frequent urination, or dark velvety patches on skin.
+                    </p>
+</div>
+</article>
+<!-- Card 4: Hormonal Acne -->
+<article class="bg-surface-container-lowest rounded-xl ambient-shadow p-space-md bento-card flex flex-col relative overflow-hidden border border-outline-variant/30">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-fixed-dim/30 rounded-bl-full -mr-4 -mt-4 pointer-events-none"></div>
+<header class="flex items-center gap-space-sm mb-space-md relative z-10">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed text-on-secondary-fixed flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">face</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Hormonal Acne</h2>
+</header>
+<div class="space-y-space-sm flex-grow relative z-10 text-on-surface-variant">
+<p class="font-body-md text-body-md"><strong class="text-on-surface">Definition:</strong> Breakouts tied to fluctuations in hormones, particularly common during puberty, menstruation, or menopause.</p>
+<p class="font-body-md text-body-md"><strong class="text-on-surface">Symptoms:</strong> Deep, cystic lesions typically on lower face/jawline.</p>
+<div class="mt-space-md pt-space-sm border-t border-outline-variant/30">
+<p class="font-label-md text-label-md text-primary font-semibold flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[18px]">medical_services</span> Seek Advice: Cystic acne not responding to OTC treatments.
+                        </p>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<div class="fixed bottom-20 left-4 z-40 md:bottom-8 md:left-8"><a href="#" class="flex items-center gap-1.5 px-3.5 py-2 rounded-full shadow-md bg-surface-container-lowest/95 backdrop-blur-sm text-primary border border-outline-variant/30 text-xs font-semibold hover:shadow-lg active:scale-95 transition-all"><span class="material-symbols-outlined text-[18px]">arrow_back</span><span>Back to Previous Guide</span></a></div><nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-xl bg-surface-bright shadow-[0_-4px_20px_rgba(124,9,61,0.08)] md:hidden flex justify-around items-center h-16 px-4 pb-safe border-t border-outline-variant/30">
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors active:scale-90 duration-200 p-2 rounded-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">home</span>
+<span class="font-label-sm text-label-sm mt-space-xs">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors active:scale-90 duration-200 p-2 rounded-lg">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">analytics</span>
+<span class="font-label-sm text-label-sm mt-space-xs">Symptoms</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary rounded-full px-4 py-1.5 active:scale-90 duration-200 shadow-sm shadow-primary/20">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">import_contacts</span>
+<span class="font-label-sm text-label-sm mt-space-xs">Topics</span>
+</button>
+</nav>
+
+
+</body></html>

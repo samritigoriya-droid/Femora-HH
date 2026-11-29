@@ -1,0 +1,501 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>FAQ &amp; Resources - Serene Health</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "on-secondary": "#ffffff",
+          "on-primary-fixed-variant": "#881645",
+          "primary-fixed": "#ffd9e1",
+          "primary": "#7c093d",
+          "on-tertiary-fixed-variant": "#03504c",
+          "on-primary-fixed": "#3f001b",
+          "primary-fixed-dim": "#ffb1c5",
+          "on-error-container": "#93000a",
+          "on-secondary-fixed-variant": "#8a1342",
+          "on-secondary-fixed": "#3f0019",
+          "on-background": "#1b1c1c",
+          "surface-container-lowest": "#ffffff",
+          "tertiary-fixed-dim": "#94d2cc",
+          "surface-tint": "#a8315d",
+          "surface-container-low": "#f5f3f3",
+          "surface-bright": "#fbf9f9",
+          "surface-container-highest": "#e4e2e2",
+          "on-secondary-container": "#720033",
+          "on-tertiary-fixed": "#00201e",
+          "error": "#ba1a1a",
+          "inverse-surface": "#303031",
+          "tertiary-fixed": "#afeee8",
+          "surface-container-high": "#e9e8e8",
+          "secondary-fixed-dim": "#ffb1c3",
+          "error-container": "#ffdad6",
+          "surface": "#fbf9f9",
+          "surface-variant": "#e4e2e2",
+          "tertiary-container": "#1d5f5a",
+          "surface-container": "#efeded",
+          "on-primary-container": "#ffb7c9",
+          "primary-container": "#9c2754",
+          "on-tertiary": "#ffffff",
+          "inverse-primary": "#ffb1c5",
+          "on-tertiary-container": "#98d6d0",
+          "secondary-container": "#ff719b",
+          "secondary-fixed": "#ffd9e0",
+          "on-surface": "#1b1c1c",
+          "on-error": "#ffffff",
+          "on-primary": "#ffffff",
+          "secondary": "#aa2f59",
+          "surface-dim": "#dbdada",
+          "outline": "#897176",
+          "inverse-on-surface": "#f2f0f0",
+          "on-surface-variant": "#564146",
+          "outline-variant": "#dcbfc5",
+          "tertiary": "#004743",
+          "background": "#fbf9f9"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "margin": "2rem",
+          "gutter-mobile": "0.75rem",
+          "gutter": "1.25rem",
+          "margin-mobile": "1rem",
+          "space-xl": "2.5rem",
+          "space-md": "1rem",
+          "space-lg": "1.5rem",
+          "space-sm": "0.5rem",
+          "space-xs": "0.25rem",
+          "margin-desktop": "64px",
+          "lg": "48px",
+          "xl": "80px",
+          "md": "24px",
+          "sm": "12px"
+        },
+        "fontFamily": {
+          "label-md": [
+            "Inter"
+          ],
+          "body-lg": [
+            "Inter"
+          ],
+          "headline-sm": [
+            "Inter"
+          ],
+          "body-md": [
+            "Inter"
+          ],
+          "headline-xl-mobile": [
+            "Inter"
+          ],
+          "headline-lg-mobile": [
+            "Inter"
+          ],
+          "headline-lg": [
+            "Inter"
+          ],
+          "label-sm": [
+            "Inter"
+          ],
+          "headline-xl": [
+            "Inter"
+          ],
+          "headline-md": [
+            "Inter"
+          ],
+          "body-sm": [
+            "Inter"
+          ],
+          "title-md": [
+            "Inter"
+          ],
+          "display-lg": [
+            "Inter"
+          ]
+        },
+        "fontSize": {
+          "label-md": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.01em",
+              "fontWeight": "500"
+            }
+          ],
+          "body-lg": [
+            "17px",
+            {
+              "lineHeight": "26px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-sm": [
+            "18px",
+            {
+              "lineHeight": "24px",
+              "letterSpacing": "-0.005em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "15px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-xl-mobile": [
+            "30px",
+            {
+              "lineHeight": "38px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg-mobile": [
+            "28px",
+            {
+              "lineHeight": "36px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-lg": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.015em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-sm": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-xl": [
+            "40px",
+            {
+              "lineHeight": "48px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "600"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "title-md": [
+            "16px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg": [
+            "48px",
+            {
+              "lineHeight": "56px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .glass-nav {
+            background: rgba(251, 249, 249, 0.85);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+
+        .accordion-content {
+            transition: max-height 0.3s ease-out, opacity 0.3s ease-out, padding 0.3s ease-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+
+        .accordion-content.expanded {
+            max-height: 500px;
+            opacity: 1;
+            padding-top: 12px;
+            padding-bottom: 24px;
+        }
+
+        .accordion-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .accordion-button[aria-expanded="true"] .accordion-icon {
+            transform: rotate(180deg);
+        }
+
+        /* Ambient Shadows */
+        .shadow-ambient {
+            box-shadow: 0 4px 20px rgba(124, 9, 61, 0.05), 0 1px 3px rgba(0, 0, 0, 0.03);
+        }
+        
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background pb-24 md:pb-0" data-mode="connect">
+<!-- TopAppBar (Mobile) -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md shadow-sm shadow-on-surface-variant/10 md:hidden border-b border-outline-variant/30">
+<div class="flex items-center justify-between px-margin-mobile py-sm w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-2">
+<button aria-label="Menu" class="p-2 -ml-2 text-primary hover:opacity-90 transition-opacity active:scale-95 duration-150 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="flex items-center gap-2"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjaMGPSNeMiEfBfqeqq-l9Pxll6BvvfXYrmNAGdFYx8DtjISoG0thEwziJymCJNeZ9TIppbas_BGZV1b9wmmHalmsB6IM8vXU22wZFLahQWjAUzzQBxuiPtw4C5fRTRnaId_4e5_Qw96Qbq3P1g3KPvwWTjnWVc4ns6h5WQ-UlE9vh2yrtOBL8qOiNYHOVwHO8nGl9W2PtzuK2Nz3pL47nZjEl_wN-ytZFxY8ZATWSddExKKcSDDoV-g" alt="Femora logo" class="h-8 w-auto object-contain"><span class="font-headline-md text-headline-md font-semibold text-primary">Femora</span></div>
+</div>
+<button class="text-primary font-body-md text-body-md hover:opacity-90 transition-opacity active:scale-95 duration-150 font-medium">
+                Find a Specialist
+            </button>
+</div>
+</header>
+<!-- TopAppBar (Web) -->
+<header class="fixed top-0 left-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md shadow-sm shadow-on-surface-variant/10 hidden md:block border-b border-outline-variant/30">
+<div class="flex items-center justify-between px-margin-desktop py-sm w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-xl">
+<div class="flex items-center gap-2">
+<button aria-label="Menu" class="p-2 -ml-2 text-primary hover:opacity-90 transition-opacity active:scale-95 duration-150 rounded-full">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="flex items-center gap-2"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjaMGPSNeMiEfBfqeqq-l9Pxll6BvvfXYrmNAGdFYx8DtjISoG0thEwziJymCJNeZ9TIppbas_BGZV1b9wmmHalmsB6IM8vXU22wZFLahQWjAUzzQBxuiPtw4C5fRTRnaId_4e5_Qw96Qbq3P1g3KPvwWTjnWVc4ns6h5WQ-UlE9vh2yrtOBL8qOiNYHOVwHO8nGl9W2PtzuK2Nz3pL47nZjEl_wN-ytZFxY8ZATWSddExKKcSDDoV-g" alt="Femora logo" class="h-8 w-auto object-contain"><span class="font-headline-md text-headline-md font-semibold text-primary">Femora</span></div>
+</div>
+<nav class="flex items-center gap-md">
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-on-surface-variant font-body-md text-body-md hover:text-primary transition-colors" href="#">Symptoms</a>
+<a class="text-primary font-semibold font-body-md text-body-md hover:opacity-90 transition-opacity" href="#">Topics</a>
+</nav>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-full font-label-md text-label-md hover:bg-surface-tint transition-colors active:scale-95 duration-150 shadow-sm">
+                Find a Specialist
+            </button>
+</div>
+</header>
+<main class="pt-24 md:pt-32 px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto pb-xl">
+<!-- Hero Section -->
+<section class="mb-lg md:mb-xl text-center md:text-left max-w-3xl">
+<nav aria-label="Breadcrumb" class="flex items-center justify-center md:justify-start gap-1.5 text-xs px-1 py-1.5 mb-3">
+  <a href="#" class="text-on-surface-variant hover:text-primary active:scale-95 text-xs font-medium flex items-center gap-1 transition-colors">
+    <span class="material-symbols-outlined text-[16px]" data-icon="home">home</span>
+    <span>Home</span>
+  </a>
+  <span class="material-symbols-outlined text-[14px] text-outline" data-icon="chevron_right">chevron_right</span>
+  <a href="#" class="text-on-surface-variant hover:text-primary active:scale-95 text-xs font-medium flex items-center gap-1 transition-colors">
+    <span>Resources</span>
+  </a>
+  <span class="material-symbols-outlined text-[14px] text-outline" data-icon="chevron_right">chevron_right</span>
+  <span class="text-primary font-semibold text-xs" aria-current="page">FAQs</span>
+</nav><h1 class="font-headline-lg-mobile md:font-display-lg text-headline-lg-mobile md:text-display-lg text-on-surface mb-sm font-semibold">Knowledge is care.</h1>
+<p class="font-body-md md:font-body-lg text-body-md md:text-body-lg text-on-surface-variant">Find clear, compassionate answers to your health questions. Explore our expert-reviewed resources to understand your body better.</p>
+</section>
+<!-- Search & Filter -->
+<section class="mb-lg">
+<div class="relative w-full max-w-2xl mx-auto md:mx-0 mb-md">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline" data-icon="search">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-lowest rounded-xl border border-outline-variant focus:border-primary-container focus:ring-2 focus:ring-primary-container/20 transition-all font-body-md text-body-md shadow-ambient outline-none placeholder:text-outline text-on-surface" placeholder="Search conditions, symptoms, or topics..." type="text">
+</div>
+<div class="flex gap-sm overflow-x-auto hide-scrollbar pb-2">
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md transition-colors shadow-sm">All Topics</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container-low font-label-md text-label-md transition-colors">Women's Health</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container-low font-label-md text-label-md transition-colors">Men's Health</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container-low font-label-md text-label-md transition-colors">Fertility</button>
+<button class="whitespace-nowrap px-4 py-2 rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:bg-surface-container-low font-label-md text-label-md transition-colors">Hormones</button>
+</div>
+</section>
+<!-- FAQ Accordion -->
+<section class="mb-xl">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-md">Common Questions</h2>
+<div class="space-y-4 max-w-3xl">
+<!-- FAQ Item 1 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-ambient overflow-hidden transition-colors duration-300 accordion-container border border-outline-variant/30">
+<button aria-expanded="false" class="w-full text-left px-6 py-5 flex items-center justify-between focus:outline-none accordion-button" onclick="toggleAccordion(this)">
+<span class="font-body-md text-body-md font-semibold text-on-surface pr-4">What causes hormonal imbalance?</span>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content px-6 bg-primary-fixed/30">
+<p class="font-body-md text-body-md text-on-surface-variant">Hormonal imbalances can be caused by various factors including chronic stress, poor diet, lack of sleep, thyroid issues, polycystic ovary syndrome (PCOS), and natural transitions like puberty, pregnancy, or menopause. Environmental toxins and certain medications can also play a role.</p>
+</div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-ambient overflow-hidden transition-colors duration-300 accordion-container border border-outline-variant/30">
+<button aria-expanded="false" class="w-full text-left px-6 py-5 flex items-center justify-between focus:outline-none accordion-button" onclick="toggleAccordion(this)">
+<span class="font-body-md text-body-md font-semibold text-on-surface pr-4">What is PCOS?</span>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content px-6 bg-primary-fixed/30">
+<p class="font-body-md text-body-md text-on-surface-variant">Polycystic Ovary Syndrome (PCOS) is a common hormonal disorder affecting individuals with ovaries during reproductive years. Symptoms may include irregular periods, excess androgen levels (leading to acne or unwanted hair growth), and polycystic ovaries. It is treatable with lifestyle changes and medication.</p>
+</div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="bg-surface-container-lowest rounded-xl shadow-ambient overflow-hidden transition-colors duration-300 accordion-container border border-outline-variant/30">
+<button aria-expanded="true" class="w-full text-left px-6 py-5 flex items-center justify-between focus:outline-none accordion-button" onclick="toggleAccordion(this)">
+<span class="font-body-md text-body-md font-semibold text-on-surface pr-4">When should I get tested?</span>
+<span class="material-symbols-outlined text-on-surface-variant accordion-icon" data-icon="expand_more">expand_more</span>
+</button>
+<div class="accordion-content px-6 bg-primary-fixed/30 expanded">
+<p class="font-body-md text-body-md text-on-surface-variant">Consider testing if you experience persistent symptoms like unexplained weight gain or loss, severe fatigue, irregular menstrual cycles, mood swings, adult acne, or difficulty conceiving. Routine health check-ups are also a good time to discuss baseline testing with your provider.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Resources (Bento Grid) -->
+<section>
+<h2 class="font-headline-md text-headline-md text-on-surface mb-md">Featured Library</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Main Card -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl shadow-ambient overflow-hidden group cursor-pointer relative min-h-[300px] border border-outline-variant/30">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A modern, bright medical clinic waiting area. Soft natural light streaming through large windows illuminating minimal, comfortable seating. A sense of calm and professional care. High-key lighting, soft white and light blue palette. Diverse patients in the background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBgr0cSTY60usb5CkW7peZ1j2iEq7OCo3UNl2f0Bl1O9GpEgLlDsJ_W7hke5NGRUUEGCQbfUAstCJc9PPnlBwl9EfDTCHTtyEs84O5VgGEYMBfzE8YICc7RPq9y2W3mKlj0Q3ssCj4SfII6Cns1iBHypWM8VlJAzwMpR511DZgayuKQ7AWd0oDtlduD4LIf8G0f1pzZN5oX8Ul_79GdDlaqYjjf0GKOY6J7R2-oAQ7eFfJHhCD40ntwUA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<span class="inline-block px-3 py-1 bg-primary-container text-on-primary rounded-full font-label-sm text-label-sm mb-3 shadow-sm">Guide</span>
+<h3 class="font-headline-md text-headline-md text-white mb-2">Understanding Thyroid Health</h3>
+<p class="font-body-md text-body-md text-white/90 line-clamp-2">A comprehensive overview of thyroid function, common disorders, and lifestyle approaches to support balance.</p>
+</div>
+</div>
+<!-- Secondary Card -->
+<div class="bg-surface-container-low rounded-xl p-6 shadow-ambient flex flex-col justify-between group cursor-pointer hover:bg-surface-container transition-colors border border-outline-variant/30">
+<div>
+<div class="w-12 h-12 bg-primary-fixed text-primary rounded-full flex items-center justify-center mb-4">
+<span class="material-symbols-outlined" data-icon="vital_signs">vital_signs</span>
+</div>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-surface mb-2">Symptom Checker</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Not sure what you're feeling? Use our interactive tool to identify potential areas for discussion with a doctor.</p>
+</div>
+<div class="mt-4 flex items-center text-primary-container font-label-md text-label-md group-hover:underline font-semibold">
+                        Start Checking <span class="material-symbols-outlined ml-1 text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Tertiary Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-ambient border border-outline-variant/40 cursor-pointer hover:shadow-md transition-shadow">
+<span class="inline-block px-3 py-1 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full font-label-sm text-label-sm mb-3">Article</span>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-surface mb-2">Nutrition &amp; Hormones</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">How your daily diet impacts hormonal balance and energy levels.</p>
+<span class="text-xs text-outline font-medium">5 min read</span>
+</div>
+<!-- Tertiary Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-ambient border border-outline-variant/40 cursor-pointer hover:shadow-md transition-shadow">
+<span class="inline-block px-3 py-1 bg-secondary-fixed text-on-secondary-fixed-variant rounded-full font-label-sm text-label-sm mb-3">Video</span>
+<h3 class="font-body-lg text-body-lg font-semibold text-on-surface mb-2">Stress Management Techniques</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Guided exercises to lower cortisol and promote relaxation.</p>
+<span class="text-xs text-outline font-medium">12 min watch</span>
+</div>
+<!-- Tertiary Card 3 -->
+<div class="bg-surface-container rounded-xl p-6 flex flex-col justify-center items-center text-center cursor-pointer hover:bg-surface-container-high transition-colors shadow-ambient border border-outline-variant/20">
+<div class="w-12 h-12 bg-primary-container text-on-primary rounded-full flex items-center justify-center mb-4 shadow-sm">
+<span class="material-symbols-outlined" data-icon="library_books">library_books</span>
+</div>
+<h3 class="font-body-md text-body-md font-semibold text-on-surface mb-1">View Full Library</h3>
+<p class="text-sm text-on-surface-variant">100+ articles &amp; guides</p>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-xl bg-surface-container-lowest shadow-[0_-4px_20px_rgba(124,9,61,0.08)] md:hidden border-t border-outline-variant/20">
+<div class="flex justify-around items-center h-16 w-full px-4 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 duration-200 p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 duration-200 p-2 rounded-lg" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="analytics">analytics</span>
+<span class="font-label-sm text-label-sm">Symptoms</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-primary-container text-on-primary rounded-full px-4 py-1 shadow-sm hover:bg-surface-tint transition-colors active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="import_contacts">import_contacts</span>
+<span class="font-label-sm text-label-sm">Topics</span>
+</a>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="w-full py-xl bg-surface-container-low mt-xl mb-16 md:mb-0 border-t border-outline-variant/30">
+<div class="flex flex-col items-center text-center px-margin-mobile space-y-md max-w-4xl mx-auto">
+<div class="flex items-center justify-center gap-2"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjaMGPSNeMiEfBfqeqq-l9Pxll6BvvfXYrmNAGdFYx8DtjISoG0thEwziJymCJNeZ9TIppbas_BGZV1b9wmmHalmsB6IM8vXU22wZFLahQWjAUzzQBxuiPtw4C5fRTRnaId_4e5_Qw96Qbq3P1g3KPvwWTjnWVc4ns6h5WQ-UlE9vh2yrtOBL8qOiNYHOVwHO8nGl9W2PtzuK2Nz3pL47nZjEl_wN-ytZFxY8ZATWSddExKKcSDDoV-g" alt="Femora logo" class="h-9 w-auto object-contain"><span class="font-headline-md text-headline-md text-primary font-semibold">Femora</span></div>
+<div class="flex flex-wrap justify-center gap-4">
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors cursor-pointer" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors cursor-pointer" href="#">Terms</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors cursor-pointer" href="#">Contact</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors cursor-pointer" href="#">About</a>
+</div>
+<p class="text-on-surface-variant font-label-md text-label-md text-sm mt-4 opacity-80 max-w-2xl">© 2024 Femora. Medical Disclaimer: Information is for educational purposes and not a substitute for professional medical advice. For emergencies, call 911 or your local emergency services immediately.</p>
+</div>
+</footer>
+<script>
+        function toggleAccordion(button) {
+            const isExpanded = button.getAttribute('aria-expanded') === 'true';
+            const content = button.nextElementSibling;
+            const container = button.closest('.accordion-container');
+            
+            // Close all other accordions
+            document.querySelectorAll('.accordion-button').forEach(btn => {
+                if (btn !== button) {
+                    btn.setAttribute('aria-expanded', 'false');
+                    btn.nextElementSibling.classList.remove('expanded');
+                    btn.closest('.accordion-container').classList.remove('bg-surface-container-lowest');
+                }
+            });
+
+            // Toggle current accordion
+            button.setAttribute('aria-expanded', !isExpanded);
+            
+            if (!isExpanded) {
+                content.classList.add('expanded');
+                container.classList.add('bg-surface-container-lowest'); 
+            } else {
+                content.classList.remove('expanded');
+                container.classList.remove('bg-surface-container-lowest');
+            }
+        }
+    </script>
+
+
+</body></html>
